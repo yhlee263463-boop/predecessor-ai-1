@@ -1,0 +1,6 @@
+.env
+.streamlit/secrets.toml
+__pycache__/
+cache/
+usage_log.csv
+eval/results/run_*.csv
